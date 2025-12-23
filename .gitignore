@@ -1,0 +1,14 @@
+
+# ===== ROS2 / colcon workspace (do not commit) =====
+colcon_ws/
+**/build/
+**/install/
+**/log/
+
+# ===== Datasets / rosbags (usually too large for git) =====
+data/bags/
+
+# ===== Misc =====
+.vscode/
+__pycache__/
+*.pyc
